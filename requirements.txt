@@ -1,0 +1,5 @@
+opencv-python
+mediapipe
+numpy
+matplotlib
+pyserial   # only needed for a real SIM800L
